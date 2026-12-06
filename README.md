@@ -26,8 +26,3 @@
 
 
 
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mina7038&layout=compact) 
- 
-
-
-
